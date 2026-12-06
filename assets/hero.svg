@@ -1,0 +1,84 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" role="img" aria-labelledby="title desc">
+<title id="title">Second Look experiment overview</title>
+<desc id="desc">Animated instrument-style graphic showing partial arm motion traces and error counts for uncertainty-directed observation.</desc>
+<rect width="1200" height="630" fill="#0a0a0a"/>
+<defs>
+  <pattern id="dotgrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r="1" fill="#2e2e2e" opacity="0.55"/>
+  </pattern>
+</defs>
+<rect x="0" y="0" width="1200" height="630" rx="0" fill="url(#dotgrid)" stroke="none" opacity="0.22" />
+<text x="56" y="58" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" fill="#3291ff" font-weight="650" text-anchor="start" opacity="1" letter-spacing="3.2">ACTIVE PERCEPTION / IMITATION LEARNING</text>
+<text x="56" y="142" font-family="Geist Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" fill="#ededed" font-weight="680" text-anchor="start" opacity="1" letter-spacing="-2.5">SECOND</text>
+<text x="56" y="222" font-family="Geist Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="78" fill="#ededed" font-weight="680" text-anchor="start" opacity="1" letter-spacing="-2.5">LOOK</text>
+<text x="58" y="268" font-family="Geist Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" fill="#8f8f8f" font-weight="450" text-anchor="start" opacity="1">When a demonstration loses an arm,</text>
+<text x="58" y="298" font-family="Geist Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" fill="#8f8f8f" font-weight="450" text-anchor="start" opacity="1">the cheapest correct move may be</text>
+<text x="58" y="328" font-family="Geist Sans, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif" font-size="21" fill="#8f8f8f" font-weight="450" text-anchor="start" opacity="1">another observation.</text>
+<line x1="58" y1="360" x2="420" y2="360" stroke="#006bff" stroke-width="3" opacity="1"/>
+<rect x="520" y="74" width="620" height="320" rx="12" fill="#101010" stroke="#2e2e2e" opacity="0.98" />
+<text x="544" y="108" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f8f8f" font-weight="650" text-anchor="start" opacity="1" letter-spacing="2.1">PARTIAL DEMONSTRATION</text>
+<text x="1116" y="108" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4d4d4d" font-weight="650" text-anchor="end" opacity="1" letter-spacing="1.7">ILLUSTRATIVE TRACE</text>
+<line x1="554" y1="228" x2="1106" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="1"/>
+<line x1="554.0" y1="110" x2="554.0" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="625.2258064516129" y1="110" x2="625.2258064516129" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="696.4516129032259" y1="110" x2="696.4516129032259" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="767.6774193548387" y1="110" x2="767.6774193548387" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="838.9032258064516" y1="110" x2="838.9032258064516" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="910.1290322580645" y1="110" x2="910.1290322580645" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="981.3548387096773" y1="110" x2="981.3548387096773" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="1052.5806451612902" y1="110" x2="1052.5806451612902" y2="228" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<text x="544" y="191" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f8f8f" font-weight="650" text-anchor="end" opacity="1" letter-spacing="1.2">LEFT WRIST</text>
+<line x1="554" y1="338" x2="1106" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="1"/>
+<line x1="554.0" y1="220" x2="554.0" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="625.2258064516129" y1="220" x2="625.2258064516129" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="696.4516129032259" y1="220" x2="696.4516129032259" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="767.6774193548387" y1="220" x2="767.6774193548387" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="838.9032258064516" y1="220" x2="838.9032258064516" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="910.1290322580645" y1="220" x2="910.1290322580645" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="981.3548387096773" y1="220" x2="981.3548387096773" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<line x1="1052.5806451612902" y1="220" x2="1052.5806451612902" y2="338" stroke="#2e2e2e" stroke-width="1" opacity="0.32"/>
+<text x="544" y="301" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#8f8f8f" font-weight="650" text-anchor="end" opacity="1" letter-spacing="1.2">RIGHT WRIST</text>
+<path d="M 554.00 205.49 L 571.81 200.60 L 589.61 196.79 L 607.42 194.01 L 625.23 191.19 L 643.03 188.46" fill="none" stroke="#ededed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+<path d="M 785.48 159.86 L 803.29 160.32 L 821.10 160.55 L 838.90 162.63 L 856.71 164.28 L 874.52 169.30 L 892.32 175.08 L 910.13 182.48 L 927.94 188.16 L 945.74 193.75 L 963.55 196.01 L 981.35 198.07 L 999.16 200.26 L 1016.97 204.46 L 1034.77 207.09 L 1052.58 210.68 L 1070.39 213.43 L 1088.19 215.40 L 1106.00 214.13" fill="none" stroke="#ededed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+<path d="M 643.03 187.89 L 660.84 183.44 L 678.65 177.40 L 696.45 170.57 L 714.26 164.35 L 732.06 160.05 L 749.87 158.17 L 767.68 158.29 L 785.48 159.32" fill="none" stroke="#4d4d4d" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round" opacity=".85"/>
+<path d="M 554.00 320.76 L 571.81 319.35 L 589.61 318.18 L 607.42 319.63 L 625.23 318.80 L 643.03 316.16 L 660.84 313.02 L 678.65 307.71 L 696.45 302.75 L 714.26 299.16 L 732.06 297.71 L 749.87 295.52 L 767.68 293.05 L 785.48 292.02 L 803.29 287.11 L 821.10 284.19 L 838.90 282.76 L 856.71 281.69" fill="none" stroke="#ededed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+<path d="M 1034.77 315.45 L 1052.58 318.44 L 1070.39 320.40 L 1088.19 320.02 L 1106.00 320.20" fill="none" stroke="#ededed" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" opacity=".92"/>
+<path d="M 856.71 282.84 L 874.52 285.52 L 892.32 289.42 L 910.13 293.24 L 927.94 296.05 L 945.74 297.85 L 963.55 299.41 L 981.35 301.78 L 999.16 305.52 L 1016.97 310.31 L 1034.77 315.06" fill="none" stroke="#4d4d4d" stroke-width="2" stroke-dasharray="3 7" stroke-linecap="round" opacity=".85"/>
+<line x1="767.6774193548387" y1="122" x2="767.6774193548387" y2="370" stroke="#006bff" stroke-width="1.5" opacity="0.9"/>
+<circle cx="767.6774193548387" cy="174" r="4" fill="#006bff"><animate attributeName="cx" values="554;1106;554" keyTimes="0;0.82;1" dur="7s" repeatCount="indefinite" calcMode="spline" keySplines="0.16 1 0.3 1;0 0 1 1"/></circle>
+<rect x="654.07" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="671.88" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="689.69" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="707.49" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="725.30" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="743.10" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="760.91" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="867.75" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="885.56" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="903.36" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="921.17" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="938.98" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="956.78" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="974.59" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="992.39" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<rect x="1010.20" y="122" width="13.53" height="248" fill="#006bff" opacity=".12"><animate attributeName="opacity" values=".06;.22;.06" dur="3.5s" repeatCount="indefinite"/></rect>
+<text x="544" y="372" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#3291ff" font-weight="650" text-anchor="start" opacity="1" letter-spacing="1.7">SECOND PASS ONLY WHERE CONFIDENCE COLLAPSES</text>
+<text x="56" y="438" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f8f8f" font-weight="650" text-anchor="start" opacity="1" letter-spacing="2.1">ERRORS ON 1,200 HELD-OUT SYNTHETIC GESTURES</text>
+<text x="56" y="483" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#ededed" font-weight="650" text-anchor="start" opacity="1" letter-spacing=".8">UNCERTAINTY-DIRECTED</text>
+<rect x="282" y="466" width="209.1" height="20" rx="3" fill="#006bff" stroke="none"><animate attributeName="width" values="0;209.1" keyTimes="0;1" dur="1.15s" begin="0.0s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+<text x="509.1" y="483" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#ededed" font-weight="680" text-anchor="start" opacity="1">37</text>
+<text x="1068" y="483" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4d4d4d" font-weight="500" text-anchor="end" opacity="1">452 extra observations</text>
+<text x="56" y="521" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f8f8f" font-weight="650" text-anchor="start" opacity="1" letter-spacing=".8">MOST-MISSING FIRST</text>
+<rect x="282" y="504" width="310.8" height="20" rx="3" fill="#a8a8a8" stroke="none"><animate attributeName="width" values="0;310.8" keyTimes="0;1" dur="1.15s" begin="0.12s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+<text x="610.8" y="521" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#8f8f8f" font-weight="680" text-anchor="start" opacity="1">55</text>
+<text x="1068" y="521" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4d4d4d" font-weight="500" text-anchor="end" opacity="1">452 extra observations</text>
+<text x="56" y="559" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f8f8f" font-weight="650" text-anchor="start" opacity="1" letter-spacing=".8">SEEDED RANDOM</text>
+<rect x="282" y="542" width="559.4" height="20" rx="3" fill="#7d7d7d" stroke="none"><animate attributeName="width" values="0;559.4" keyTimes="0;1" dur="1.15s" begin="0.24s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+<text x="859.4" y="559" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#8f8f8f" font-weight="680" text-anchor="start" opacity="1">99</text>
+<text x="1068" y="559" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4d4d4d" font-weight="500" text-anchor="end" opacity="1">452 extra observations</text>
+<text x="56" y="597" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" fill="#8f8f8f" font-weight="650" text-anchor="start" opacity="1" letter-spacing=".8">NO SECOND PASS</text>
+<rect x="282" y="580" width="808.0" height="20" rx="3" fill="#ea001d" stroke="none"><animate attributeName="width" values="0;808.0" keyTimes="0;1" dur="1.15s" begin="0.36s" fill="freeze" calcMode="spline" keySplines="0.16 1 0.3 1"/></rect>
+<text x="1108.0" y="597" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="18" fill="#8f8f8f" font-weight="680" text-anchor="start" opacity="1">143</text>
+<text x="1068" y="597" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#4d4d4d" font-weight="500" text-anchor="end" opacity="1">0 extra observations</text>
+<text x="1138" y="610" font-family="Geist Mono, ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#8f8f8f" font-weight="400" text-anchor="end" opacity="1">matched acquisition arms must answer every case</text>
+</svg>
